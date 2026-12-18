@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:29:34.184Z",
+  "generated_at": "2026-12-18T04:32:50.566Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -291,6 +291,17 @@
       "last_pushed_at": "2026-12-18T04:29:32.186Z",
       "language": "python",
       "lines": 8
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-18T04:32:48.546Z",
+      "last_pushed_at": "2026-12-18T04:32:48.546Z"
     }
   }
 }
